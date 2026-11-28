@@ -20,7 +20,7 @@ if __name__ == "__main__":
         processes.append(process)
         process.start()
     for process in processes:
-            process.join()
+        process.join()
 
     end = time.perf_counter()
 
