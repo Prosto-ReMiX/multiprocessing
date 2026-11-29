@@ -1,7 +1,5 @@
 import os
-import shutil
-import time
-from multiprocessing import Pool, Process
+from multiprocessing import Pool
 from pathlib import Path
 
 from PIL import Image, ImageOps
