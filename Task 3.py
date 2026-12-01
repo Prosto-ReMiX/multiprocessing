@@ -1,19 +1,24 @@
+import math
 import time
-from multiprocessing import Pool, Process
-from task_1_1 import generate_list_of_lists
+from multiprocessing import Pool
+from Functions import generate_lists_of_range_numbers
 
 def primitive_search(numbers):
-    output_list = []
-    for counter_i in range(len(numbers)):
-        for counter_j in range(1, len(numbers)):
-            if numbers[counter_i] % numbers[counter_j] != 0:
-                output_list.append(numbers[counter_i])
-    return output_list
-    pass
+    return [number for number in numbers if is_prime(number)]
+
+def is_prime(number):
+    if 3 >= number > 1:
+        return True
+    counter = 2
+    flag = True
+    for counter in range(counter, int(math.sqrt(number)) + 1):
+        if number % counter == 0:
+            flag = False
+    return flag
 
 if __name__ == "__main__":
-    lists = generate_list_of_lists(1, 1000000, 1000000, 10, False)
-    processes = []
+    # print(primitive_search([1, 2, 3, 4, 5, 6, 7, 8, 9, 10]))
+    lists = generate_lists_of_range_numbers(1, 1000000, 10)
 
     start = time.perf_counter()
 
@@ -21,4 +26,5 @@ if __name__ == "__main__":
        result = pool.map(primitive_search, lists)
 
     end = time.perf_counter()
+    print(result)
     print(f"[параллельно] Затраченное время: {end - start:.4f} сек.")

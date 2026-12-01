@@ -4,12 +4,12 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="4b837222-3967-4464-aa4b-01b5ca3ad178" name="Changes" comment="Решение задачи 2">
-      <change afterPath="$PROJECT_DIR$/Task 3.py" afterDir="false" />
+    <list default="true" id="4b837222-3967-4464-aa4b-01b5ca3ad178" name="Changes" comment="Предварительное решение задачи 3. Оптимизация кода.">
+      <change afterPath="$PROJECT_DIR$/Functions.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task 1.1.py" beforeDir="false" afterPath="$PROJECT_DIR$/task_1_1.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Task 1.py" beforeDir="false" afterPath="$PROJECT_DIR$/Task 1.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task 2.py" beforeDir="false" afterPath="$PROJECT_DIR$/Task 2.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Task 3.py" beforeDir="false" afterPath="$PROJECT_DIR$/Task 3.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/task_1_1.py" beforeDir="false" afterPath="$PROJECT_DIR$/task_1_1.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -75,6 +75,7 @@
     "Python.Task 2.executor": "Run",
     "Python.Task 3.executor": "Run",
     "Python.Tast 1.1.executor": "Run",
+    "Python.pool.executor": "Run",
     "Python.sample.executor": "Run",
     "Python.task_1_1.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
@@ -82,7 +83,7 @@
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "git-widget-placeholder": "master",
-    "git.auto.fetch.suggestion.counter": "2",
+    "git.auto.fetch.suggestion.counter": "3",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.jshint": "true",
     "node.js.detected.package.tslint": "true",
@@ -112,7 +113,11 @@
       <workItem from="1795634207551" duration="9968000" />
       <workItem from="1795699088797" duration="3188000" />
       <workItem from="1795857709887" duration="8428000" />
-      <workItem from="1795948577864" duration="7252000" />
+      <workItem from="1795948577864" duration="7925000" />
+      <workItem from="1796012171183" duration="750000" />
+      <workItem from="1796048963889" duration="4572000" />
+      <workItem from="1796126243764" duration="1568000" />
+      <workItem from="1796127832162" duration="1592000" />
     </task>
     <task id="LOCAL-00001" summary="Project commit">
       <option name="closed" value="true" />
@@ -130,7 +135,15 @@
       <option name="project" value="LOCAL" />
       <updated>1795883770422</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="Предварительное решение задачи 3. Оптимизация кода.">
+      <option name="closed" value="true" />
+      <created>1795956764712</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1795956764712</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -140,15 +153,17 @@
     <MESSAGE value="Создание проекта/добавление файлов. Решение задачи 1" />
     <MESSAGE value="Project commit" />
     <MESSAGE value="Решение задачи 2" />
-    <option name="LAST_COMMIT_MESSAGE" value="Решение задачи 2" />
+    <MESSAGE value="Предварительное решение задачи 3. Оптимизация кода." />
+    <option name="LAST_COMMIT_MESSAGE" value="Предварительное решение задачи 3. Оптимизация кода." />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/Multiprocessing$Task_1.coverage" NAME="Task 1 Coverage Results" MODIFIED="1795682274613" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/Multiprocessing$task_1_1.coverage" NAME="task_1_1 Coverage Results" MODIFIED="1795954633198" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Multiprocessing$task_1_1.coverage" NAME="task_1_1 Coverage Results" MODIFIED="1796127927964" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/Multiprocessing$sample.coverage" NAME="sample Coverage Results" MODIFIED="1795676761803" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/Multiprocessing$Task_2.coverage" NAME="Task 2 Coverage Results" MODIFIED="1795861377807" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/Multiprocessing$Task_1_1.coverage" NAME="Task 1.1 Coverage Results" MODIFIED="1795682259603" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/Multiprocessing$Task_3.coverage" NAME="Task 3 Coverage Results" MODIFIED="1795956338304" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Multiprocessing$Task_3.coverage" NAME="Task 3 Coverage Results" MODIFIED="1796129267941" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Multiprocessing$pool.coverage" NAME="pool Coverage Results" MODIFIED="1796128240560" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$USER_HOME$/AppData/Local/Programs/Python/Python314/Lib/multiprocessing" />
     <SUITE FILE_PATH="coverage/Multiprocessing$Tast_1_1.coverage" NAME="Tast 1.1 Coverage Results" MODIFIED="1795681396376" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>
