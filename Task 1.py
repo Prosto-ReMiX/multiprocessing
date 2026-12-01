@@ -2,13 +2,13 @@ import random
 import time
 from multiprocessing import Pool, Queue
 from multiprocessing import Process
+from Functions import generate_lists_of_random_numbers
 
 def sum_numbers(gen, queue):
     queue.put(sum(gen))
 
 if __name__ == "__main__":
-    my_numbers = [random.randint(1, 100) for _ in range(1000000)]
-    lists = [my_numbers[i:i + 250000] for i in range(0, len(my_numbers), 250000)]
+    lists = generate_lists_of_random_numbers(1, 100, 1000000, 4)
     data_queue = Queue()
     result = 0
     processes = []

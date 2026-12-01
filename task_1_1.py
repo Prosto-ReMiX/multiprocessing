@@ -1,10 +1,10 @@
 import random
 import time
 from multiprocessing import Pool
+from Functions import generate_lists_of_random_numbers
 
 if __name__ == '__main__':
-    my_numbers = [random.randint(1, 100) for _ in range(1000000)]
-    lists = [my_numbers[i:i + 250000] for i in range(0, len(my_numbers), 250000)]
+    lists = generate_lists_of_random_numbers(1, 100, 1000000, 4, True)
 
     start = time.perf_counter()
 
