@@ -7,7 +7,9 @@ def primitive_search(numbers):
     return [number for number in numbers if is_prime(number)]
 
 def is_prime(number):
-    if 3 >= number > 1:
+    if number < 2:
+        return False
+    if number <= 3:
         return True
     counter = 2
     flag = True
